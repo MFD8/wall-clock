@@ -36,6 +36,15 @@ about new days changed nothing measurable, so the sentence was left out.
   installation, confirmed by hand, worked.
 - **Other agents, macOS and Linux.**
 
+## Security scan
+
+[SkillSpector](https://github.com/NVIDIA/SkillSpector) static scan, 2026-12-12:
+22/100, MEDIUM, recommendation CAUTION. One HIGH finding: the skill writes to
+the agent's settings file (`~/.claude/settings.json`), which is what it is for.
+The instruction limits it to the two hooks and tells the agent not to repeat
+the file's other contents, which may hold keys. No scripts, no network access,
+no dependencies. A manual review agreed.
+
 ## How rare is the fault?
 
 A search of the tester's own Claude Code history (14,076 assistant messages,

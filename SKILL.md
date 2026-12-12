@@ -1,7 +1,8 @@
 ---
 name: wall-clock
-description: One-time setup that ties an agent's sense of time to the computer's clock. Run only when the user asks for it by name.
-disable-model-invocation: true
+description: "Time awareness for AI agents: a one-time setup that ties the agent to the computer's clock with a three-point rule and two one-line hooks. For agents that guess the time, treat a session as a day, say good night unasked, or lose dates after compaction. Run only when the user asks for the wall-clock setup. Not a timer or scheduler."
+license: MIT
+compatibility: "Any agent that loads an instruction file in every session; the hooks need an agent with prompt hooks (tested with Claude Code). Uses the date command."
 ---
 
 # Wall clock
@@ -34,7 +35,8 @@ there, update it. Follow the file's own conventions. Not sure which file? Ask.
 Two one-line hooks: `date` whenever the user sends a message, with its output
 visible to you, and a note before the conversation is compacted, so that the
 summary keeps the dates. In Claude Code, merge this into
-`~/.claude/settings.json`, keeping the hooks already there:
+`~/.claude/settings.json`, keeping the hooks already there. Change nothing else
+in the file, and do not repeat its other contents: they may hold keys.
 
 ```json
 {

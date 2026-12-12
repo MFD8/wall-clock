@@ -63,8 +63,10 @@ none.
 
 **Tested** with Claude Code (Opus 5.5) on Windows: dates stay right across
 midnight, a weekend and a long pause; after compaction the dates survive (one
-run). **Not tested:** other agents, macOS and Linux. Details, including what
-could not be tested: [TESTS.md](TESTS.md).
+run). **Not tested:** other agents, macOS and Linux. Security scan: no
+scripts, no network; the one finding is the write to the agent's settings
+file, which is the skill's purpose. Details, including what could not be
+tested: [TESTS.md](TESTS.md).
 
 ## Undo
 
