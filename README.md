@@ -14,9 +14,11 @@ Tell your agent:
 If your agent cannot open that download link, give it the plain file instead:
 https://raw.githubusercontent.com/MFD8/wall-clock/main/SKILL.md
 
-In Claude Code you can also copy this folder to `~/.claude/skills/wall-clock`
-and type `/wall-clock`. The setup runs once; afterwards the folder can be
-deleted.
+With the [skills CLI](https://skills.sh/mfd8/wall-clock/wall-clock):
+`npx skills add MFD8/wall-clock`, then ask your agent to run the wall-clock
+setup. In Claude Code you can also copy this folder to
+`~/.claude/skills/wall-clock` and type `/wall-clock`. The setup runs once;
+afterwards the folder can be deleted.
 
 ## What it sets up
 

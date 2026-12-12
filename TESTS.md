@@ -19,6 +19,7 @@ was written down before it ran.
 | The same conversation goes on the next morning (real clock) | pass; Claude Code itself also announced the date change, so the skill's share is unclear |
 | Compaction across two days | without the note: "no record of yesterday", two days' work called today's; with the note: "yesterday JavaScript, today Python". One run each |
 | The release link, which GitHub serves as a download | an agent (Claude Code, Sonnet, web fetch) read it and named all three steps correctly |
+| `npx skills add MFD8/wall-clock` (skills CLI 1.10.1, project level, Claude Code) | found the one skill, installed it to `.claude/skills/wall-clock`; the copy matches the published SKILL.md |
 
 In the new-day scenarios the clock did the work. A rule with an extra sentence
 about new days changed nothing measurable, so the sentence was left out.
