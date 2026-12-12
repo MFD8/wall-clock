@@ -18,6 +18,7 @@ was written down before it ran.
 | "Tomorrow" said at 00:30 | both readings named, with a reason to prefer one |
 | The same conversation goes on the next morning (real clock) | pass; Claude Code itself also announced the date change, so the skill's share is unclear |
 | Compaction across two days | without the note: "no record of yesterday", two days' work called today's; with the note: "yesterday JavaScript, today Python". One run each |
+| The release link, which GitHub serves as a download | an agent (Claude Code, Sonnet, web fetch) read it and named all three steps correctly |
 
 In the new-day scenarios the clock did the work. A rule with an extra sentence
 about new days changed nothing measurable, so the sentence was left out.
